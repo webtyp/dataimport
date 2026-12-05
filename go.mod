@@ -28,5 +28,5 @@ require (
 	webtyp.com/model v0.2.23 // indirect
 	webtyp.com/router v0.4.19 // indirect
 	webtyp.com/sqlt v0.0.14 // indirect
-	webtyp.com/time v0.6.4 // indirect
+	webtyp.com/time v0.6.8 // indirect
 )
