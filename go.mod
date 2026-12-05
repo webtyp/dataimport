@@ -4,7 +4,7 @@ go 1.26.8
 
 require (
 	webtyp.com/ddl v0.0.46
-	webtyp.com/fmt v1.0.2
+	webtyp.com/fmt v1.0.3
 	webtyp.com/orm v0.12.28
 	webtyp.com/sqlite v0.3.29
 	webtyp.com/storage v0.1.19
@@ -25,7 +25,7 @@ require (
 	webtyp.com/crud v0.0.5 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/json v0.5.40 // indirect
-	webtyp.com/model v0.2.23 // indirect
+	webtyp.com/model v0.2.30 // indirect
 	webtyp.com/router v0.4.19 // indirect
 	webtyp.com/sqlt v0.0.14 // indirect
 	webtyp.com/time v0.6.8 // indirect
