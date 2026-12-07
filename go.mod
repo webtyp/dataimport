@@ -31,7 +31,7 @@ require (
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/model v0.2.31 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/router v0.5.17 // indirect
+	webtyp.com/router v0.5.20 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
 	webtyp.com/sqlt v0.0.21 // indirect
 	webtyp.com/time v0.6.8 // indirect
