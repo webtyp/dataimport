@@ -29,7 +29,7 @@ require (
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/json v0.5.40 // indirect
-	webtyp.com/model v0.2.32 // indirect
+	webtyp.com/model v0.2.33 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/router v0.5.22 // indirect
 	webtyp.com/securityevent v0.0.2 // indirect
