@@ -38,6 +38,8 @@ func (s *memSnapshot) Columns(table string) ([]ddl.ColumnInfo, error) {
 	return nil, errors.New("table not found")
 }
 
+func (*memSnapshot) Indexes(string) ([]string, error) { return nil, nil }
+
 func (s *memSnapshot) ReadTable(table string) (storage.Rows, error) {
 	for _, t := range s.tables {
 		if t.name == table {
