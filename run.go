@@ -222,6 +222,13 @@ func Run[T any](db *orm.DB, snap ddl.Snapshot, fixes *Corrections, p Plan[T], se
 			if err := st.Run(Session[T]{Report: rep, Modules: mods, source: src}); err != nil {
 				return fmt.Errorf("%s %s: %w", wfmt.Err("step").Error(), st.Name, err)
 			}
+			// Rows this step inserted are uncommitted, so the database still sees the tables as empty and would
+			// pick a slow index for the next step's lookups.
+			if m, ok := tx.FastQueryTableMeasurer(); ok {
+				if err := m.MeasureTablesForFastQueries(); err != nil {
+					return fmt.Errorf("%s %s: %w", wfmt.Err("step").Error(), st.Name, err)
+				}
+			}
 		}
 		if mode == Rehearse || len(rep.Problems()) > 0 || rep.Balanced() != nil {
 			return ErrRolledBack
