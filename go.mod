@@ -3,11 +3,11 @@ module webtyp.com/dataimport
 go 1.26.8
 
 require (
-	webtyp.com/ddl v0.0.65
+	webtyp.com/ddl v0.0.66
 	webtyp.com/fmt v1.0.5
-	webtyp.com/orm v0.12.72
-	webtyp.com/sqlite v0.3.52
-	webtyp.com/storage v0.2.9
+	webtyp.com/orm v0.12.73
+	webtyp.com/sqlite v0.3.53
+	webtyp.com/storage v0.2.14
 )
 
 require (
@@ -22,7 +22,7 @@ require (
 	modernc.org/memory v1.11.0 // indirect
 	modernc.org/sqlite v1.54.0 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
-	webtyp.com/crud v0.0.49 // indirect
+	webtyp.com/crud v0.0.50 // indirect
 	webtyp.com/definitioncheck v0.0.17 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.22 // indirect
@@ -33,9 +33,7 @@ require (
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/router v0.5.25 // indirect
 	webtyp.com/securityevent v0.0.10 // indirect
-	webtyp.com/sqlt v0.0.32 // indirect
+	webtyp.com/sqlt v0.0.33 // indirect
 	webtyp.com/time v0.6.8 // indirect
 	webtyp.com/unixid v0.3.6 // indirect
 )
-
-replace webtyp.com/storage => ../storage
