@@ -5,7 +5,7 @@ go 1.26.8
 require (
 	webtyp.com/ddl v0.0.69
 	webtyp.com/fmt v1.0.5
-	webtyp.com/orm v0.12.81
+	webtyp.com/orm v0.12.82
 	webtyp.com/sqlite v0.3.56
 	webtyp.com/storage v0.2.17
 )
@@ -23,8 +23,8 @@ require (
 	modernc.org/sqlite v1.54.0 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/context v0.0.23 // indirect
-	webtyp.com/crud v0.0.58 // indirect
-	webtyp.com/definitioncheck v0.0.19 // indirect
+	webtyp.com/crud v0.0.59 // indirect
+	webtyp.com/definitioncheck v0.0.20 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.24 // indirect
 	webtyp.com/files v0.0.4 // indirect
